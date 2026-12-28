@@ -1,6 +1,8 @@
 # MacBook Duo · Foldable Concept
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/macbook-duo.html)
+
+## How can I build a finish selector for a dual-screen laptop concept page?
 
 Explore a fictional foldable laptop through six feature cards, scroll transitions and finish controls in a single static page.
 

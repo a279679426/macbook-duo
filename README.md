@@ -1,6 +1,8 @@
 # MacBook Duo · 双屏概念机
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/macbook-duo.html)
+
+## 怎么用原生 JavaScript 做双屏笔记本概念页的外观切换？
 
 用单页交互展示一台可折叠双屏笔记本。六张特性卡、滚动动效和外观选项分别演示产品信息的不同层次。
 
