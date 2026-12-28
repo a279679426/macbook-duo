@@ -1,44 +1,23 @@
-# MacBook Duo 页面 / macbook-duo
+# MacBook Duo · 双屏概念机
 
-简体中文 · [English](README.en.md)
+**简体中文** · [English](README.en.md)
 
-**用一页交互式网页展示两台电脑的对比。**
+用单页交互展示一台可折叠双屏笔记本。六张特性卡、滚动动效和外观选项分别演示产品信息的不同层次。
 
-Static MacBook comparison demo.
+## 快速开始
 
-适合用作静态网页和对比交互的小型示例。
+直接打开 `index.html` 即可测试导航和交互。当前仓库未包含产品渲染图，图片区域会缺图。
 
-## 项目入口
+```sh
+python3 -m http.server 8765 --bind 127.0.0.1
+```
 
-[index.html](index.html)
+也可以用上面的命令启动本地服务，访问 http://127.0.0.1:8765。用方向键或触摸横滑切换卡片，再切换外观选项。
 
-## 当前范围
+## 使用说明
 
-静态网页。
+完整展示需要 `assets/hero.webp`、`assets/design.webp` 和 `assets/detail.webp`。页面只演示交互，产品参数为概念设定，无购买功能。
 
----
+## 相关文件
 
-<!-- catalog-intro-end -->
-## MacBook Duo
-
-参考 https://www.apple.com.cn/iphone-duo/ 制作的 MacBook Duo 概念展示网站。
-
-范围：全局导航、Hello 首屏、六张重点轮播卡片、可折叠设计介绍与三机展示图，到该模块结束。没有后台、支付或真实购物功能。
-
-直接在浏览器中打开 `index.html` 即可；也可在此目录运行 `python3 -m http.server 8765 --bind 127.0.0.1`，访问 http://127.0.0.1:8765 。无需安装依赖。
-
-动效：首屏淡入、产品轻微滚动缩放、悬浮毛玻璃导航、模块进入视野显现、轮播平滑切换与播放/暂停、外观选项反馈。支持触摸横滑与左右方向键，适配手机屏幕及减少动态效果设置。
-
-产品为概念设计；MacBook Duo 文案不代表已公布的产品参数。图片由内置 image_gen 创建并转为 WebP，保存在 assets/hero.webp、assets/design.webp、assets/detail.webp。银色选项使用 CSS 调色作视觉演示。Apple 图标取自参考页 SVG。原站摄影、产品视频和业务功能不包含在项目内。
-
-## 图片生成提示词
-
-每张使用以下公共提示加上对应段落，内置 image_gen 一次生成，无重试。
-
-公共提示：Use case: product-mockup. Asset type: premium Apple-inspired product landing page raster artwork. Fictional Apple MacBook Duo foldable dual-screen computer. Consistent industrial design: ultra-thin space-black aluminum halves, precise silver machined edges and hinge, gently rounded corners, glass OLED screens with very thin black bezels. Photorealistic Apple-quality studio product rendering. Pure white #ffffff seamless background, no environment, no people, no props, no captions, no labels, no watermark. Screen wallpaper is rich cool blue/cyan/purple flowing macOS waves. Wide landscape composition, approximately 1536x1024 or wider.
-
-HERO: A single complete device centered with generous clean white margin, opened in laptop posture, three-quarter front view so both full screens are visible. The bottom half is entirely a luminous touch OLED display with a tasteful macOS dock of small app icons; absolutely NO physical keyboard or separate trackpad. Top display shows the flowing wallpaper with one subtle minimal translucent app window. Delicate natural contact shadow, crisp precision metal edges, balanced dramatic but soft studio light. Product occupies about 76 percent of canvas width, fully inside frame.
-
-DESIGN PANORAMA: Exactly THREE instances of the same device arranged side by side with clear spacing and enough white margin. Left device stands in tent posture seen at oblique angle; center device is completely unfolded flat at 180 degrees as one large wide display facing the camera upright, with the subtle central hinge seam visible; right device is opened in laptop posture with a lower touch OLED display and upper display. All three have the same dark aluminum chassis, silver edges, and blue cyan purple screen wallpapers. Absolutely no physical keyboards, no detached keyboards, no extra devices. Full bodies visible. Product catalog clarity.
-
-DETAIL: Cinematic macro close-up of the precision metallic hinge and exceptionally thin silver machined edge of the same space-black dual-screen device. Two screen halves are slightly open at a shallow angle, tactile fine-grained aluminum, thin black glass bezels, a sliver of cool blue cyan display reflection. Focus on one finely engineered central hinge transition and parallel wafer-thin edges. Pure white seamless background. Wide landscape composition with intentional white breathing room and realistic premium studio photography. No text, no physical keyboard.
+[index.html](index.html) · [styles.css](styles.css) · [script.js](script.js) · [署名](NOTICE.txt)

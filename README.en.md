@@ -1,17 +1,23 @@
-# macbook-duo
+# MacBook Duo · Foldable Concept
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Static MacBook comparison demo.**
+Explore a fictional foldable laptop through six feature cards, scroll transitions and finish controls in a single static page.
 
-Open the static page to explore the comparison layout and interactions.
+## Quick start
 
-## Getting started
+Open `index.html` to test navigation and controls. Product renders are absent from this checkout, so image areas will be incomplete.
 
-Open index.html in any modern browser.
+```sh
+python3 -m http.server 8765 --bind 127.0.0.1
+```
 
-See the [project setup and source notes](README.md) for its configuration and runtime details.
+Alternatively, start the local server above and visit http://127.0.0.1:8765. Use arrow keys or swipe between cards, then switch the finish.
 
-## Project entry point
+## Usage notes
 
-[index.html](index.html)
+The layout expects `assets/hero.webp`, `assets/design.webp` and `assets/detail.webp`. Specifications are fictional and checkout is unavailable.
+
+## Files and resources
+
+[index.html](index.html) · [styles.css](styles.css) · [script.js](script.js) · [Credits](NOTICE.txt)
