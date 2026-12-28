@@ -18,6 +18,8 @@ python3 -m http.server 8765 --bind 127.0.0.1
 
 ## 使用说明
 
+打开本地概念页，检查了页面和按钮。仓库不含三张产品渲染图，无法复现完整视觉效果。
+
 完整展示需要 `assets/hero.webp`、`assets/design.webp` 和 `assets/detail.webp`。页面只演示交互，产品参数为概念设定，无购买功能。
 
 ## 相关文件

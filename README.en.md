@@ -18,6 +18,8 @@ Alternatively, start the local server above and visit http://127.0.0.1:8765. Use
 
 ## Usage notes
 
+Opened the local concept page and checked for controls. The three product renders are absent, so the complete visual design cannot be reproduced.
+
 The layout expects `assets/hero.webp`, `assets/design.webp` and `assets/detail.webp`. Specifications are fictional and checkout is unavailable.
 
 ## Files and resources
